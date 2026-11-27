@@ -1,0 +1,8 @@
+{
+  "name": "Remix Kurir Matematika",
+  "description": "Game mengantar paket 3D sambil menyelesaikan soal matematika penjumlahan dan pengurangan bersusun 3 angka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
